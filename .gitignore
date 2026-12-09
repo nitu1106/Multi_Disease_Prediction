@@ -1,0 +1,18 @@
+
+# Ignore downloaded datasets
+datasets/
+
+# Ignore trained model files
+models/*.pkl
+models/*.joblib
+models/*.h5
+models/*.keras
+models/*.pth
+models/*.pt
+
+__pycache__/
+*.pyc
+
+# Ignore virtual environments
+venv/
+.venv/
