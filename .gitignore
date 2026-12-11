@@ -1,6 +1,7 @@
 
 # Ignore downloaded datasets
 datasets/
+processed_images/
 
 # Ignore trained model files
 models/*.pkl
